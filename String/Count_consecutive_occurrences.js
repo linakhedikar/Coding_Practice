@@ -15,3 +15,25 @@ function compressString(input) {
   return output;
 }
 console.log(compressString("aabbcccc"));
+
+//Solution 2
+
+function compressString(input) {
+  let output = "";
+  let count = 1;
+
+  for (let i = 0; i < input.length; i++) {
+    if (input[i] === input[i + 1]) {
+      count++;
+    } else {
+      output += input[i] + count;
+      count = 1;
+    }
+  }
+
+  return output;
+}
+
+console.log(compressString("aabbcccc"));
+// Output: a2b2c4
+
