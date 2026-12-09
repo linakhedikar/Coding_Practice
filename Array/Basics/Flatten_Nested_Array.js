@@ -22,3 +22,23 @@ function flatten(arr) {
   return result;
 }
 console.log(flatten([1, [2, [3, 4], 5]]));
+
+
+//Solution 2
+function flatten(arr) {
+  let result = [];
+
+  for (const item of arr) {
+    if (Array.isArray(item)) {
+      const flattened = flatten(item);
+
+      for (const value of flattened) {
+        result.push(value);
+      }
+    } else {
+      result.push(item);
+    }
+  }
+
+  return result;
+}
