@@ -10,6 +10,14 @@ function findSecondLargest(arr) {
       secondLargest = arr[i];
     }
   }
+  
+  if (secondLargest === -Infinity) {
+    return null;
+  }
   return secondLargest;
+  
 }
-console.log(findSecondLargest([10, 5, 30, 20]));
+console.log(findSecondLargest([10, 5, 30, 20])); //20
+console.log(findSecondLargest([10, 10]));        // null
+console.log(findSecondLargest([5]));             // null
+console.log(findSecondLargest([]));              // null
