@@ -1,4 +1,6 @@
 function findSecondLargest(arr) {
+  //initialize two variables, largest and secondLargest, with -Infinity so that any valid number in the array can be compared with them.
+ 
   let largest = -Infinity;
   let secondLargest = -Infinity;
 
